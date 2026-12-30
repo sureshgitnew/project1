@@ -7,7 +7,7 @@ public class FactorialIterative {
         int num = scanner.nextInt();
         
         if (num < 0) {
-            System.out.println("Factorial is not defined for negative numbers.");
+            System.out.println("Factorial is not defined for POSITIVE numbers.");
         } else {
             long factorial = 1;
             for (int i = 1; i <= num; i++) {
